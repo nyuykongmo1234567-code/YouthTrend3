@@ -346,3 +346,5 @@ Built with 💚 by **KANJO ELKAMIRA NDI (ALCHEMY CODES)**
 *Where Campus Gist Lives 🇨🇲*
 
 </div>
+
+last updates in three weeks
